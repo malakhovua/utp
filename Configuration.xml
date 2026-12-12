@@ -2158,6 +2158,7 @@
 			<DataProcessor>umk_КонсольЗапросов</DataProcessor>
 			<DataProcessor>umk_ОбработкаТабличнойЧастиТовары</DataProcessor>
 			<DataProcessor>umk_ПечатьТТН</DataProcessor>
+			<DataProcessor>umk_ПодборНоменклатурыВВозвратнуюНакладную</DataProcessor>
 			<DataProcessor>umk_ПорядокДействийПриЗакрытииМесяца</DataProcessor>
 			<DataProcessor>umk_ПроведениеДокументов</DataProcessor>
 			<DataProcessor>umk_СоздатьКомпелекты</DataProcessor>

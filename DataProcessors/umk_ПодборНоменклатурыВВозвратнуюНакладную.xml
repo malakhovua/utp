@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.11">
+	<DataProcessor uuid="fcf67602-595b-4047-8b6a-a7405523ab0b">
+		<InternalInfo>
+			<xr:GeneratedType name="DataProcessorObject.umk_ПодборНоменклатурыВВозвратнуюНакладную" category="Object">
+				<xr:TypeId>436dc7da-c807-4748-9374-379b54d650a1</xr:TypeId>
+				<xr:ValueId>24f717ad-9f6d-421a-84b6-6c854bbd1dd2</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DataProcessorManager.umk_ПодборНоменклатурыВВозвратнуюНакладную" category="Manager">
+				<xr:TypeId>25239602-c0ab-4b6f-aa38-1950a660e987</xr:TypeId>
+				<xr:ValueId>91d82f46-a131-481e-9cf1-d4dc53af3ee9</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<Name>umk_ПодборНоменклатурыВВозвратнуюНакладную</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Подбор номенклатуры в возвратную накладную</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Підбір номенклатури в зворотну накладну</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment>Подбор из реализаций контрагента в документ ВозвратТоваровОтПокупателя (аналог обработки 1С 7.7)</Comment>
+			<UseStandardCommands>false</UseStandardCommands>
+			<DefaultForm>DataProcessor.umk_ПодборНоменклатурыВВозвратнуюНакладную.Form.ФормаУФ</DefaultForm>
+			<AuxiliaryForm/>
+			<IncludeHelpInContents>false</IncludeHelpInContents>
+			<ExtendedPresentation/>
+			<Explanation/>
+		</Properties>
+		<ChildObjects>
+			<Form>ФормаУФ</Form>
+		</ChildObjects>
+	</DataProcessor>
+</MetaDataObject>
