@@ -4,7 +4,7 @@
 	<setForAttributesByDefault>false</setForAttributesByDefault>
 	<independentRightsOfChildObjects>true</independentRightsOfChildObjects>
 	<object>
-		<name>DataProcessor.umk_ПодборНоменклатурыВВозвратнуюНакладную</name>
+		<name>DataProcessor.ПодборНоменклатурыВВозвратнуюНакладную</name>
 		<right>
 			<name>Use</name>
 			<value>true</value>
