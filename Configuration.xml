@@ -278,6 +278,7 @@
 			<Subsystem>ПродажиУМК</Subsystem>
 			<Subsystem>УправлениеПроизводством</Subsystem>
 			<Subsystem>УправлениеРозничнойТорговлей</Subsystem>
+			<Subsystem>ДополнительныеВозможности</Subsystem>
 			<StyleItem>РамкаЭпицентра</StyleItem>
 			<StyleItem>ТекстВторостепеннойНадписи</StyleItem>
 			<StyleItem>ТекстИнформационнойНадписи</StyleItem>
@@ -790,6 +791,7 @@
 			<Role>ПравоАдминистрирования</Role>
 			<Role>Редактирование_ВН_П2_НН</Role>
 			<Role>ПравоРаботыСВнешнимиОбработками</Role>
+			<Role>ДоступКСервисуClaude</Role>
 			<CommonTemplate>Аккредитив</CommonTemplate>
 			<CommonTemplate>ДоверенностьБланк</CommonTemplate>
 			<CommonTemplate>ЗаголовокОтчета</CommonTemplate>
@@ -945,6 +947,7 @@
 			<CommonModule>Ценообразование</CommonModule>
 			<CommonModule>controller_api_1c77</CommonModule>
 			<CommonModule>ОбщегоНазначенияСерверWEB</CommonModule>
+			<CommonModule>СервисClaude</CommonModule>
 			<ExchangePlan>ОбменССайтомЗаказами</ExchangePlan>
 			<ExchangePlan>ОбменССайтомТоварами</ExchangePlan>
 			<ExchangePlan>ОбменУправлениеТорговымПредприятиемРозничнаяТорговля</ExchangePlan>
@@ -957,6 +960,7 @@
 			<XDTOPackage>DOCUMENTINVOICE_PRN_Silpo</XDTOPackage>
 			<XDTOPackage>COMDOC_006</XDTOPackage>
 			<HTTPService>umk_UNF_exchange</HTTPService>
+			<HTTPService>СервисClaude</HTTPService>
 			<WSReference>edin_WebServ</WSReference>
 			<WSReference>CBR_DailyInfoWebServ</WSReference>
 			<EventSubscription>ВерсионированиеОбъектов_ПередЗаписьюСправочника</EventSubscription>
@@ -1107,6 +1111,7 @@
 			<Constant>ОбработкаПечатиРН</Constant>
 			<Constant>НовыйМеханизмУчетаВозврата</Constant>
 			<Constant>СкладВозврата</Constant>
+			<Constant>ИспользоватьСервисClaude</Constant>
 			<CommonForm>ВыборБонуснойНоменклатуры</CommonForm>
 			<CommonForm>ДиалогРегламентногоЗадания</CommonForm>
 			<CommonForm>МониторНастроекОбменаДанными</CommonForm>
@@ -2549,6 +2554,8 @@
 			<InformationRegister>ОплатаВходящаяБК</InformationRegister>
 			<InformationRegister>ПараметрыПодключенияWEB</InformationRegister>
 			<InformationRegister>ЗагрузкаКамерыДопЗначения</InformationRegister>
+			<InformationRegister>ЖурналСервисаClaude</InformationRegister>
+			<InformationRegister>КлючиДоступаСервисаClaude</InformationRegister>
 			<AccumulationRegister>БракВПроизводстве</AccumulationRegister>
 			<AccumulationRegister>ВзаиморасчетыПоВзносамВФонды</AccumulationRegister>
 			<AccumulationRegister>ВзаиморасчетыПоНачислениямЗаСчетФСС</AccumulationRegister>
